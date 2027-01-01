@@ -12,3 +12,7 @@
 ## Exploit Codeを検証する
 
 - EXPLOIT DATABASE: https://www.exploit-db.com/
+
+## マルウェア解析サービス
+
+- ANY.RUN: https://any.run/
